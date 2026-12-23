@@ -1,0 +1,38 @@
+name: "🚀 Task: Release"
+description: "Prepare, publish, and verify a release"
+title: "[Task] Release v0.0.0"
+labels: ["Task"]
+body:
+  - type: input
+    id: summary
+    attributes:
+      label: "Summary"
+      description: "What is released, and why now"
+    validations:
+      required: true
+
+  - type: textarea
+    id: checklist
+    attributes:
+      label: "Checklist"
+      description: "Remove the steps that do not apply"
+      value: |
+        - [ ] Version updated in the package and docs
+        - [ ] Release notes written, including breaking changes and migration steps
+        - [ ] `dev` merged into `master`
+        - [ ] Commit on `master` tagged `vX.Y.Z`
+        - [ ] GitHub Release published
+        - [ ] Packages and container images published
+        - [ ] Release installed from the published artifact and checked
+        - [ ] Documentation site updated
+        - [ ] Announcement published
+    validations:
+      required: false
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: "Notes"
+      description: "Links, risks, and rollback plan"
+    validations:
+      required: false

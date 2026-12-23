@@ -1,0 +1,12 @@
+{
+  "MD013": false,
+  "MD029": false,
+  "MD024": { "siblings_only": true },
+  "MD041": false,
+  "MD060": false,
+  "MD040": false,
+  "MD036": false,
+  "MD034": false,
+  // The profile banner needs a sized, linked image
+  "MD033": { "allowed_elements": ["a", "img"] }
+}
