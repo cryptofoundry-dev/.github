@@ -17,7 +17,7 @@ We make no profit promises, fake no volume, and launch no tokens.
 
 ## Open-source work
 
-Our engineers have worked on the open-source [ADAMANT](https://github.com/Adamant-im) ecosystem since 2016. Some of the projects you can read and run:
+We build on software that our engineers created and maintained in the open-source [ADAMANT](https://github.com/Adamant-im) ecosystem since 2016. Some of the projects you can read and run:
 
 - [currencyinfo](https://github.com/Adamant-im/currencyinfo): crypto and fiat exchange rates from many sources behind one REST API
 - [ipfs-node](https://github.com/Adamant-im/ipfs-node): IPFS storage node with bounded disk usage, replication, and a REST API
