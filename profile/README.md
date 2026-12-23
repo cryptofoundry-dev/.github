@@ -4,7 +4,7 @@ cryptofoundry builds self-hosted crypto software for teams that want to own what
 
 ## What we build
 
-| | |
+| Service | What it covers |
 | --- | --- |
 | [**Bots and automation**](https://adamant.business/bots-and-automation/) | Self-hosted bots, monitoring, alerting, and execution tools |
 | [**Payments and licensing**](https://adamant.business/crypto-payments/) | Non-custodial payments, subscriptions, and license keys |
